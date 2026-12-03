@@ -27,7 +27,7 @@ def part_one():
 
 
 def part_two():
-    bkd = 0
+    total = 0
     for i in range(len(trees)):
         for j in range(i + 1, len(trees)):
             t1y, t1x = trees[i]
@@ -36,8 +36,8 @@ def part_two():
                 continue
             dy, dx = t2y - t1y, t2x - t1x
             if (t1y - dx, t1x + dy) in trees and (t2y - dx, t2x + dy) in trees:
-                bkd += 1
-    print(bkd)
+                total += 1
+    print(total)
 
 
 part_one()
